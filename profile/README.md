@@ -56,8 +56,9 @@ Found a vulnerability? Write to [security@passtuck.com](mailto:security@passtuck
 | Web | [app.passtuck.com](https://app.passtuck.com) |
 | Windows, macOS, Linux | [passtuck/download](https://github.com/passtuck/download) — installers with automatic updates |
 | Firefox | [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/passtuck/) |
+| Chrome | [chromewebstore.google.com](https://chromewebstore.google.com/detail/passtuck/kkhgcgggebfakojfkliecfleanmjfaah) |
 | Telegram | [@passtuckbot](https://t.me/passtuckbot) — open your vault right in the chat |
 
 ### Contact
 
-[support@passtuck.com](mailto:support@passtuck.com) · [privacy@passtuck.com](mailto:privacy@passtuck.com) · Made in Ukraine 🇺🇦
+[support@passtuck.com](mailto:support@passtuck.com) · [privacy@passtuck.com](mailto:privacy@passtuck.com)
