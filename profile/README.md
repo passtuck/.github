@@ -61,4 +61,4 @@ Found a vulnerability? Write to [security@passtuck.com](mailto:security@passtuck
 
 ### Contact
 
-[support@passtuck.com](mailto:support@passtuck.com) · [privacy@passtuck.com](mailto:privacy@passtuck.com)
+[support@passtuck.com](mailto:support@passtuck.com)
