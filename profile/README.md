@@ -47,8 +47,6 @@ Passwords are encrypted and decrypted only on your device. The server stores cip
 | Sign-in | Mandatory 2FA, passkeys, recovery key |
 | Breach checks | k-anonymity, your passwords never leave the device |
 
-Found a vulnerability? Write to [security@passtuck.com](mailto:security@passtuck.com). Please do not open public issues for security reports.
-
 ### Get Passtuck
 
 | Platform | |
