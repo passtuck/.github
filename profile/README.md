@@ -1,4 +1,4 @@
-<p align="center">
+<p align="">
   <a href="https://passtuck.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="passtuck-logo-on-dark.svg">
@@ -7,14 +7,14 @@
   </a>
 </p>
 
-<h3 align="center">Password manager for teams</h3>
+<h3 align="">Password manager for teams</h3>
 
-<p align="center">
+<p align="">
   Every project. Every service. Every password — under control.<br>
   End-to-end encrypted on your device, shared with your team, one price for everyone.
 </p>
 
-<p align="center">
+<p align="">
   <a href="https://passtuck.com/en"><b>Website</b></a> ·
   <a href="https://app.passtuck.com"><b>Open the app</b></a> ·
   <a href="https://passtuck.com/en/download"><b>Download</b></a> ·
